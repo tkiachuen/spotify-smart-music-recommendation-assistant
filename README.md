@@ -23,7 +23,7 @@ This project is a C++ console application that recommends Spotify playlists base
 
 ## Development Environment
 
-- Microsoft Visual Studio 2022
+- Visual Studio 
 
 ## Author
 
