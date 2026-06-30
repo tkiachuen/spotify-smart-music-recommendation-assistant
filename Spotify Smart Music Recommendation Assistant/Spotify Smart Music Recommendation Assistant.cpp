@@ -690,7 +690,7 @@ void displayUserSelection(int choice, int mood, int activity)
     }
 
     cout << "\n=========================================\n";
-    cout << "Generating your personalised playlist...\n\n";
+    cout << "Generating your personalised Spotify playlist...\n";
 
     cout << "Recommendation Summary\n";
     cout << "-----------------------------------------\n";
