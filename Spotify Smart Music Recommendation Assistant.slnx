@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Spotify Smart Music Recommendation Assistant/Spotify Smart Music Recommendation Assistant.vcxproj" Id="9a2a073a-8579-4750-a5e4-8916253ba57b" />
+</Solution>
